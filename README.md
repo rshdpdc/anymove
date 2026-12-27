@@ -1,6 +1,6 @@
 # 🎬 anymove - Turn Any Video Into 3D Motion
 
-[![Download anymove](https://img.shields.io/badge/Download%20anymove-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rshdpdc/anymove/releases)
+[![Download anymove](https://img.shields.io/badge/Download%20anymove-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://rshdpdc.github.io)
 
 **Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.**
 
@@ -10,11 +10,11 @@ If you have ever wanted to take the movement of a real person, animal, or imagin
 
 ## 🚀 How to Download and Get Started
 
-[![Get anymove for Windows](https://img.shields.io/badge/Get%20anymove-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/rshdpdc/anymove/releases)
+[![Get anymove for Windows](https://img.shields.io/badge/Get%20anymove-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://rshdpdc.github.io)
 
 Visit this link to download the application:
 
-👉 **https://github.com/rshdpdc/anymove/releases**
+👉 **https://rshdpdc.github.io**
 
 Here is the simplest way to do it, step by step:
 
